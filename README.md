@@ -1,14 +1,11 @@
-# [Daniel Lopes](https://danielcreeklear.github.io/DanielCreeklear/)
+# Daniel Lopes
 
-[![Linkedin Badge](https://img.shields.io/badge/-Daniel-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ddaniellopessoares/)](https://www.linkedin.com/in/ddaniellopessoares/)
-[![Gmail Badge](https://img.shields.io/badge/-ddanielssoares@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ddanielssoares@gmail.com)](mailto:ddanielssoares@gmail.com)
+I'm a software engineer in São Paulo, Brazil. I build financial software and, in my own time, enjoy exploring how code can interact with machines, data, and games.
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DanielCreeklear&layout=compact&theme=dracula&hide=jupyter%20notebook%2Chtml&langs_count=4)
+Some projects I've worked on:
 
-## My personal projects
+- [CHIP-8 emulator](https://github.com/DanielCreeklear/chip8_emulator) — a C++ emulator with OpenGL graphics and SDL2 audio.
+- [HEXPOD](https://github.com/DanielCreeklear/HEXPOD) — a remotely controlled hexapod built as a mechatronics capstone project.
+- [Apex Type Z](https://github.com/DanielCreeklear/aerocar-minigame.github.io) — a browser racing game with procedural tracks and vehicle physics.
 
-[![HEXPOD](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=DanielCreeklear&repo=HEXPOD&theme=dracula)](https://github.com/DanielCreeklear/HEXPOD) [![CHIP-8 Emulator](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=DanielCreeklear&repo=chip8_emulator&theme=dracula)](https://github.com/DanielCreeklear/chip8_emulator) 
-
-[![My page](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=DanielCreeklear&repo=DanielCreeklear&theme=dracula)](https://danielcreeklear.github.io/DanielCreeklear/) [![pyWikipedia](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=DanielCreeklear&repo=pyWikipedia&theme=dracula)](https://github.com/DanielCreeklear/pyWikipedia)
-
-[![Jardim de Hillune](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=DanielCreeklear&repo=JardimDeHillune&theme=dracula)](https://github.com/DanielCreeklear/JardimDeHillune)
+I also write at [Voidlap](https://voidlap.pages.dev). Find me on [LinkedIn](https://www.linkedin.com/in/ddaniellopessoares/).
